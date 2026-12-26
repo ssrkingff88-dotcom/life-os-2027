@@ -1,0 +1,27 @@
+# Cloudflare Pages cache headers.
+# The app has no content-hashed asset names, so JS/CSS must revalidate.
+# When we start hashing asset names, add an immutable rule for /assets/* here.
+
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/
+  Cache-Control: no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, must-revalidate
+
+/manifest.webmanifest
+  Cache-Control: no-cache, must-revalidate
+
+/*
+  Cache-Control: no-cache, must-revalidate
+
+/icon-192.png
+  Cache-Control: public, max-age=604800
+
+/icon-512.png
+  Cache-Control: public, max-age=604800
+
+/icon-maskable-512.png
+  Cache-Control: public, max-age=604800
